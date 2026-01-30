@@ -1,0 +1,96 @@
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.pagina-formulario {
+  margin: 0;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+}
+
+.encabezado {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.encabezado h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.formulario-registro {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  background-color: #1f1f2e;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.bloque-formulario {
+  margin-bottom: 30px;
+}
+
+.bloque-formulario h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+/* zona de inputs */
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="file"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+/* RADIO Y CHECKBOX */
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+/* TEXTO EXTRA */
+p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.boton-enviar {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #667eea, #ff6a88);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.boton-enviar2 {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+}

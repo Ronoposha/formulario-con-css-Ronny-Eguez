@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="pagina-formulario">
+
+<header class="encabezado">
+    <h1 class="titulo-principal">Completa el formulario para unirte</h1> 
+</header>
+
+<form class="formulario-registro" action="">
+
+<!-- Seccion 1 - Datos personales -->
+<section class="seccion-formulario">
+    <h2 class="titulo-seccion">
+        <img src="assets/user.png" alt=" " class="icono-seccion">
+        Datos personales
+    </h2>
+
+    <label class="campo-formulario">
+        Nombre completo:
+        <br>
+        <input class="input-texto" type="text" placeholder="Escriba su nombre" required>
+    </label><br><br>
+
+    <label class="campo-formulario">
+        Correo Electrónico:
+        <br>
+        <input class="input-texto" type="text" placeholder="Escriba su correo electrónico" required>
+    </label><br><br>
+
+    <label class="campo-formulario">
+        Contraseña <br>
+        <input class="input-texto" type="password" placeholder="Escriba su contraseña" required>
+    </label><br><br>
+
+    <label class="campo-formulario">
+        Edad:
+        <br>
+        <input class="input-texto" type="number" placeholder="Escriba su edad" required>
+    </label><br><br>
+
+    <label class="campo-formulario">
+        Fecha de nacimiento:
+        <br>
+        <input class="input-texto" type="date" required>
+    </label><br>
+
+    <!-- Seccion de preferencias -->
+    <h2 class="titulo-seccion">
+        <img src="assets/icons8-settings-50.png" alt="" class="icono-seccion">
+        Preferencias
+    </h2>
+
+    Lenguaje Favorito:
+    <br><input type="radio" name="lenguaje"> HTML
+    <br><input type="radio" name="lenguaje"> CSS
+    <br><input type="radio" name="lenguaje"> JavaScript
+    <br><br>
+
+    <label>¿Qué te gusta hacer?</label>
+    <br><input type="checkbox"> Programar
+    <br><input type="checkbox"> Jugar videojuegos
+    <br><input type="checkbox"> Diseñar
+</section>
+
+<!-- ARCHIVO Y MENSAJE -->
+<section class="seccion-formulario">
+    <h2 class="titulo-seccion">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z"/>
+            <path d="M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2"/>
+        </svg>
+        Información Adicional
+    </h2>
+
+    <label class="campo-formulario">
+        Sube una foto tuya tamaño carnet:
+        <input class="input-texto" type="file">
+    </label><br><br>
+
+    <label class="campo-formulario">
+        Cuéntanos por qué quieres aprender a programar
+    </label><br>
+
+    <textarea class="textarea-formulario" rows="4" cols="40"></textarea>
+</section>
+
+<!-- VIDEO -->
+<section class="seccion-formulario">
+    <h2 class="titulo-seccion">Video de presentación</h2>
+
+    <label>Sube un video de presentación</label>
+    <input class="input-texto" type="file" accept="video/*">
+
+    <p class="texto-ayuda">
+        En este video puedes contar quién eres, qué te gusta y por qué quieres aprender a programar
+    </p>
+</section><br>
+
+<!-- BOTÓN -->
+<section class="seccion-formulario">
+    <input class="boton-enviar" type="submit" value="Enviar Inscripción">
+</section>
+
+</form>
+
+<footer class="pie-pagina">
+    <p>© Academia de programadores 2026</p>
+</footer>
+
+</body>
+</html>
